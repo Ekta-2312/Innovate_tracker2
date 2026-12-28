@@ -15,11 +15,11 @@
   "description": "",
   "dependencies": {
     "@types/axios": "^0.9.36",
-    "@vercel/node": "^3.0.0",
-    "axios": "^1.11.0",
+    "@vercel/node": "^4.0.0",
+    "axios": "^1.22.0",
     "cors": "^2.8.5",
     "express": "^5.1.0",
-    "mongoose": "^8.16.5"
+    "mongoose": "^8.24.15"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
